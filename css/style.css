@@ -54,6 +54,14 @@
   color: black;
 }
 
+.href-semibold {
+  font-size: 16px;
+  color: #FFFFFF;
+  font-family: open_sans-semibold;
+  text-decoration: none;
+  color: black;
+}
+
 body {
   display: flex;
   justify-content: center;

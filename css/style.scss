@@ -68,6 +68,10 @@
     @include font($font-family: poppins-reg);
     color: black;
 }
+.href-semibold{
+    @include font($font-family: open_sans-semibold);
+    color: black;
+}
 body{
     display: flex;
     justify-content: center;
