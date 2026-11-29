@@ -39,6 +39,7 @@
     text-decoration: none;
 }
 @mixin img__gallery(){
+    position: relative;
     width: 268px;
     height: 386px;
 }
@@ -255,8 +256,8 @@ header{
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding-top: 103px;
-    border: #ee0653 3px solid;
+    padding-top: 100px;
+    // border: #ee0653 3px solid;
 }
 .quality__gallery{
     display: flex;
@@ -265,11 +266,11 @@ header{
     gap: 32px;
     margin: 72px 136px 80px 136px;
 }
-.quality_gallery__top{
+.quality__gallery__top{
     @include img__gallery();
 
 }
-.quality_gallery__bottom{
+.quality__gallery__bottom{
     @include img__gallery();
     margin-top: 68px;
 }
@@ -289,4 +290,16 @@ header{
     color: #000000;
     width: 233px;
     height: 58px;
+    margin-right: 36px;
+}
+.circles{
+    position: absolute;
+    margin-right: 1337px;
+    margin-top: 75px;
+}
+.gallery__description{
+    @include font(24px, overlock-black);
+    position: absolute;
+    line-height: 32px;
+    color: white;
 }
