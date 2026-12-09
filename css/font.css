@@ -1,0 +1,29 @@
+@font-face {
+  font-family: "open_sans-semibold";
+  src: url(../fonts/Open_Sans/static/OpenSans-SemiBold.ttf);
+}
+@font-face {
+  font-family: "poppins-reg";
+  src: url(../fonts/Poppins/Poppins-Regular.ttf);
+}
+@font-face {
+  font-family: "overlock-reg";
+  src: url(../fonts/overlock/Overlock-Regular.ttf);
+}
+@font-face {
+  font-family: "overlock-black";
+  src: url(../fonts/overlock/Overlock-Black.ttf);
+}
+@font-face {
+  font-family: "overlock-bold";
+  src: url(../fonts/overlock/Overlock-Bold.ttf);
+}
+@font-face {
+  font-family: "inter-reg";
+  src: url(../fonts/Inter/static/Inter_18pt-Regular.ttf);
+  font-weight: 400;
+}
+@font-face {
+  font-family: "inter-bold";
+  src: url(../fonts/Inter/static/Inter_18pt-Bold.ttf);
+}
