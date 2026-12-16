@@ -2,36 +2,7 @@
     margin: 0;
     box-sizing: border-box;
 }
-@font-face {
-    font-family: "open_sans-semibold";
-    src: url(../fonts/Open_Sans/static/OpenSans-SemiBold.ttf);
-}
-@font-face {
-    font-family: "poppins-reg";
-    src: url(../fonts/Poppins/Poppins-Regular.ttf);
-}
-@font-face {
-    font-family: "overlock-reg";
-    src: url(../fonts/overlock/Overlock-Regular.ttf);
-}
-@font-face {
-    font-family: "overlock-black";
-    src: url(../fonts/overlock/Overlock-Black.ttf);
-}
-@font-face {
-    font-family: "overlock-bold";
-    src: url(../fonts/overlock/Overlock-Bold.ttf);
-}
-@font-face {
-    font-family: "inter-reg";
-    src: url(../fonts/Inter/static/Inter_18pt-Regular.ttf);
-    font-weight: 400;
-}
-@font-face {
-    font-family: 'inter-bold';
-    src: url(../fonts/Inter/static/Inter_18pt-Bold.ttf);
-}
-
+@import "fonts.css";
 @mixin font($size: 16px, $font-family: overlock-reg){
     font-size: $size;
     color: #FFFFFF;
@@ -79,16 +50,17 @@
     @include font($font-family: open_sans-semibold);
     color: black;
 }
+.container{
+    flex-direction: column;
+}
 body{
     display: flex;
     justify-content: center;
 }
-.container{
-    flex-direction: column;
-}
+
 header{
     background-position: center;
-    background-image: url("../img/img_1.png");
+    background-image: url("../img/header.png");
     width: 1440px;
     height: 840px;
     background-repeat: no-repeat;
@@ -96,6 +68,9 @@ header{
     display: flex;
     flex-direction: column;
     padding: 0px 149px 0px 135px ;
+}
+footer{
+    background-color: rgb(20, 27, 35);
 }
 .nav{
     width: 1156px;
@@ -121,7 +96,7 @@ header{
     
 }
 .nav__menu__text{
-    @include font($font-family: inter-reg);
+    @include font($font-family: inter-regular);
     position: relative;
     text-decoration: none;
     cursor: pointer;
@@ -234,7 +209,7 @@ header{
 }
 .button__get-started{
     @include font($font-family: open_sans-semibold);
-    @include button($width:150px, $height: 68px);
+    @include button($width:150px, $height: 60px);
 }
 .members{
     width: 451px;
@@ -251,7 +226,7 @@ header{
     height: 30px;
 }
 .members__bottom{
-    @include font($font-family: inter-reg);
+    @include font($font-family: inter-regular);
     height: 24px;
     text-transform: uppercase;
 }
@@ -331,47 +306,189 @@ header{
 }
 
 .why-choose-us{
+    background-color: #F4F4F4;
     width: 1440px;
     height: 587px;
     display: grid;
-    background-color: #ee0653;
-    grid-template-columns: 133px 422px 220px 468px 195px;
-    grid-template-rows: 72px 450px 75px;
+    grid-template-columns: 133px 422px 222px 468px 195px;
+    grid-template-rows: 68px 450px 75px;
 }
 .why-choose-us__img{
+    padding-top: 4px;;
     display: grid;
     grid-row: 2;
     grid-column: 2;
     grid-template-columns: 1fr 1fr;
     grid-template-rows: 1fr 1fr;
-    column-gap: 27px;
+    column-gap: 26px;
 }
 .why-choose-us__img__small{
     display: grid;
     grid-column: 2;
-    row-gap: 27px;
+    row-gap: 26px;
 }
 .list-choose{
-
+    align-items: center;
     display: grid;
     grid-column: 4;
     grid-row: 2;
     grid-template-rows: 78px 48px 200px 64px 60px;
     gap: 0;
 }
-.list-choose p {
+.list-choose h2 {
+    @include font(48px, overlock-bold);
+
     display: flex;
     grid-row: 1;
     justify-content: end;
+    color: #000000
 }
-.list-choose ol {
+
+.list{
+    @include font(24px, open_sans-semibold);
     display: flex;
-    grid-row: 3;
     align-items: end;
     flex-direction: column;
+    gap: 24px;
+    grid-row: 3;
+    list-style: none;
+    color: rgb(98, 98, 98);
+    padding: 0;
 }
-.list-choose a{
-    grid-row: 5;
+.list__li{
     display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 32px;
+}
+.list img {
+    margin-left: 16px;
+    opacity: 40%;
+}
+.know-more__block{
+    position: relative;
+    grid-row: 5;
+    display: grid;
     justify-content: end;
+}
+.know-more{
+    @include button($color: white, $bgc: black, $width: 124px, $height: 60px);
+    border-radius: 8px;
+    display: grid;
+}
+.trainer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-top: 100px;
+}
+.trainer h2{
+    @include font(48px, overlock-bold);
+    color: #000000;
+}
+.trainer__gallery{
+    gap: 32px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 48px 136px 100px;
+}
+.trainer__gallery__img{
+    border-radius: 16px;
+    margin-bottom: 12px;
+}
+.trainer__gallery__block{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.trainer__gallery__block p{
+    @include font(24px, open_sans-semibold);
+    color: black;
+}
+.contact{
+    display: flex;
+    flex-direction: row;
+    margin-top: 16px;
+    height: 24px;
+    gap: 17px;
+    
+}
+.get-advice{
+    display: grid;
+    background-color: #2D2D2Dff;
+    grid-template-columns: 129px 561px 139px 409px 201px;
+}
+.get-advice__gallery{
+    display: flex;
+    grid-column: 2;
+    border-radius: 50%;
+    background-color: #4e4e4e;
+    height: 561px;
+    align-items: center;
+    overflow: hidden;
+    padding-right: 10px;
+}
+
+.get-advice__link{
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    grid-column: 4;
+    @include font(48px, overlock-bold);
+    color: white;
+    text-decoration: none;
+}
+
+.get-advice__link__href{
+    margin-top: 48px;
+    gap: 32px;
+    display: flex;
+
+}
+
+.get-advice__link__href__apple{
+    display: flex;
+    padding-left: 16px;
+    background-color: white;
+    width: 176px;
+    border-radius: 6px;
+    color: black;
+    align-items: center;
+
+    flex-direction: row;
+
+}
+.get-advice__link__href__google{
+    display: flex;
+    align-items: center;
+    padding-left: 16px;
+    flex-direction: row;
+
+    background: transparent;
+    border: 2px solid #FFFFFF;
+    border-radius: 6px;
+    width: 176px;
+    height: 61px;
+}
+.get-advice__text{
+    margin-left: 16px;
+
+}
+.text-top{
+    font-size: 12px;
+    font-family: "inter-regular";
+}
+.text-bottom{
+    text-decoration: none;
+    font-size: 18px;
+    font-family: "inter-medium";
+    font-style: normal;
+    font-weight: 500;
+    line-height: 26px;
+
 }
